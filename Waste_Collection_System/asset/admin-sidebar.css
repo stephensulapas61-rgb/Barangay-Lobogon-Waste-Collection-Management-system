@@ -1,0 +1,142 @@
+.admin-feature-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #dff2f8;
+}
+
+.admin-shared-sidebar {
+    flex: 0 0 245px;
+    width: 245px;
+    background: #fff;
+    border-right: 1px solid #e2e8f0;
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 20;
+}
+
+.admin-shared-brand-logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #16a34a;
+    background: #ecfdf5;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.admin-shared-brand-title {
+    margin: 12px 0 2px;
+    color: #111827;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.admin-shared-brand-subtitle {
+    margin: 0 0 20px;
+    color: #6b7280;
+    font-size: 11px;
+    line-height: 1.35;
+    text-align: center;
+}
+
+.admin-shared-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 4px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    color: #374151;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.admin-shared-nav-link i {
+    width: 18px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.admin-shared-nav-link:hover {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+.admin-shared-nav-link.active {
+    background: #10c44c;
+    color: #fff;
+    font-weight: 600;
+}
+
+.admin-shared-profile {
+    margin-top: 24px;
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.admin-shared-avatar {
+    display: inline-flex;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.admin-shared-profile-name {
+    color: #111827;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.admin-shared-profile-role,
+.admin-shared-profile-note {
+    color: #6b7280;
+    font-size: 10.5px;
+    line-height: 1.35;
+}
+
+.admin-shared-profile-note {
+    margin: 8px 0 0;
+}
+
+.admin-feature-main {
+    flex: 1;
+    min-width: 0;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 24px 26px;
+}
+
+@media (max-width: 991.98px) {
+    .admin-feature-layout {
+        flex-direction: column;
+    }
+
+    .admin-shared-sidebar {
+        flex-basis: auto;
+        width: 100%;
+        border-right: 0;
+        border-bottom: 1px solid #e2e8f0;
+        padding: 14px 16px;
+    }
+
+    .admin-feature-main {
+        padding: 14px;
+    }
+}

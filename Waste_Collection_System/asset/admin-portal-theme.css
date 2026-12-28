@@ -1,0 +1,287 @@
+:root {
+    --admin-ink: #111827;
+    --admin-muted: #6b7280;
+    --admin-sidebar: #0c141d;
+    --admin-sidebar-border: #1b2836;
+    --admin-canvas: #a9bcc9;
+    --admin-green: #00c853;
+    --admin-green-dark: #087c3d;
+    --admin-surface: #ffffff;
+    --admin-border: #e5e7eb;
+}
+
+html,
+body {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+body {
+    color: var(--admin-ink) !important;
+    background-color: #b7eef5 !important;
+    background-image: url("Background.png") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+.login-stage {
+    background: transparent !important;
+}
+
+.login-stage > .sky-wave-left,
+.login-stage > .sky-wave-right,
+.login-stage > .building-cream,
+.login-stage > .building-blue-mid,
+.login-stage > .building-peach,
+.login-stage > .green-truck-body,
+.login-stage > .tree-left,
+.login-stage > .tree-right,
+.login-stage > .waste-bin-unit,
+.login-stage > .worker-figure,
+.login-stage > .ground-strip {
+    display: none !important;
+}
+
+.admin-sidebar,
+.admin-shared-sidebar,
+.app-shell > .sidebar,
+.app-wrapper > .sidebar,
+.portal-shell > .sidebar,
+.layout > .sidebar {
+    width: 245px !important;
+    min-width: 245px !important;
+    background: var(--admin-sidebar) !important;
+    border-color: var(--admin-sidebar-border) !important;
+    color: #ffffff !important;
+    padding: 20px 14px 14px !important;
+}
+
+.layout > .sidebar {
+    padding: 0 !important;
+}
+
+.layout .admin-shared-sidebar {
+    min-height: 100vh;
+}
+
+.admin-sidebar .brand-name,
+.admin-shared-brand-title,
+.brand-title,
+.brand-name {
+    color: #ffffff !important;
+}
+
+.admin-shared-brand-subtitle,
+.brand-subtitle,
+.brand-role {
+    color: #94a3b8 !important;
+}
+
+.sidebar-link,
+.nav-item-link,
+.nav-link-custom,
+.admin-shared-nav-link {
+    min-height: 40px;
+    padding: 10px 14px !important;
+    border-radius: 8px !important;
+    color: #cbd5e1 !important;
+    font-size: 13px !important;
+    text-decoration: none;
+}
+
+.sidebar-link:hover,
+.nav-item-link:hover,
+.nav-link-custom:hover,
+.admin-shared-nav-link:hover {
+    background: rgba(255, 255, 255, 0.07) !important;
+    color: #ffffff !important;
+}
+
+.sidebar-link.active,
+.nav-item-link.active,
+.nav-link-custom.active,
+.admin-shared-nav-link.active {
+    background: var(--admin-green) !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+}
+
+.admin-desk-card,
+.sidebar-bottom-card,
+.admin-card,
+.sidebar-footer-card,
+.sidebar-profile-card,
+.admin-shared-profile {
+    background: #131f2d !important;
+    border-color: #263442 !important;
+    color: #ffffff !important;
+}
+
+.admin-name,
+.admin-details h6,
+.admin-shared-profile-name,
+.profile-name,
+.admin-desk-title {
+    color: #ffffff !important;
+}
+
+.admin-location,
+.admin-details p,
+.admin-shared-profile-role,
+.admin-shared-profile-note,
+.profile-role,
+.profile-note,
+.admin-desk-sub {
+    color: #94a3b8 !important;
+}
+
+.layout-shell,
+.app-shell,
+.app-wrapper,
+.portal-shell,
+.admin-feature-layout,
+.main-wrapper,
+.main-stage,
+.main-viewport,
+.main-content-wrapper,
+.main-content,
+.admin-feature-main {
+    background: transparent !important;
+}
+
+.main-viewport,
+.main-content-wrapper,
+.main-content,
+.portal-shell .content-container,
+.admin-feature-main {
+    padding: 24px 26px 28px !important;
+}
+
+.control-center-card,
+.content-card,
+.reports-sheet,
+.main-stage .content-container,
+.registry-card,
+.card-form {
+    width: 100% !important;
+    max-width: 1080px !important;
+    border: 1px solid var(--admin-border) !important;
+    border-radius: 16px !important;
+    background: var(--admin-surface) !important;
+    padding: 24px 26px 26px !important;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.09) !important;
+}
+
+.control-title,
+.page-main-title,
+.sheet-title,
+.header-title,
+.registry-header h1,
+.card-form h1 {
+    color: var(--admin-ink) !important;
+    font-size: 21px !important;
+    line-height: 1.25;
+}
+
+.header-icon-sq,
+.header-icon-box,
+.header-icon-circle,
+.title-icon-badge {
+    width: 44px !important;
+    min-width: 44px !important;
+    height: 44px !important;
+    background: var(--admin-green) !important;
+}
+
+.control-subtitle,
+.page-main-subtitle,
+.sheet-subtitle,
+.intro {
+    font-size: 12px !important;
+    color: var(--admin-muted) !important;
+}
+
+.bottom-console-bar,
+.bottom-status-bar,
+.bottom-portal-bar {
+    background: var(--admin-sidebar) !important;
+    color: #ffffff !important;
+}
+
+.btn-success,
+.btn-new-schedule,
+.btn-register-household,
+.btn-edit-profile,
+.btn-update-password,
+.btn-manage-logs {
+    min-height: 40px;
+    background-color: var(--admin-green-dark) !important;
+    border-color: var(--admin-green-dark) !important;
+    color: #ffffff !important;
+}
+
+.btn-success:hover,
+.btn-new-schedule:hover,
+.btn-register-household:hover,
+.btn-edit-profile:hover,
+.btn-update-password:hover,
+.btn-manage-logs:hover {
+    background-color: #066331 !important;
+    border-color: #066331 !important;
+    color: #ffffff !important;
+}
+
+.sidebar-link:focus-visible,
+.nav-item-link:focus-visible,
+.nav-link-custom:focus-visible,
+.admin-shared-nav-link:focus-visible,
+.btn:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #34d399 !important;
+    outline-offset: 2px;
+}
+
+@media (max-width: 991.98px) {
+    .admin-feature-layout,
+    .app-shell,
+    .app-wrapper,
+    .portal-shell,
+    .layout-shell {
+        min-height: 100vh;
+    }
+
+    .admin-shared-sidebar,
+    .app-shell > .sidebar,
+    .app-wrapper > .sidebar,
+    .portal-shell > .sidebar,
+    .layout > .sidebar {
+        width: 100% !important;
+        min-width: 100% !important;
+    }
+
+    .layout .admin-shared-sidebar {
+        min-height: 0;
+    }
+
+    .main-viewport,
+    .main-content-wrapper,
+    .main-content,
+    .content-container,
+    .admin-feature-main {
+        padding: 20px 14px 28px !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .control-center-card,
+    .content-card,
+    .reports-sheet,
+    .profile-card,
+    .registry-card,
+    .card-form {
+        padding: 18px 14px !important;
+        border-radius: 12px !important;
+    }
+}
